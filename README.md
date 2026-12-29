@@ -1,3 +1,5 @@
+Last updated: 2026-12-12
+
 # مكتبة heroicons للغة APL
 
 مكتبة heroicons للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `heroicons`.
